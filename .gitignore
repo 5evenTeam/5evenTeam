@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local preview artifacts
+preview*.html
+*-preview.html
+readme-*.json
+readme-*.html
+test-*.json
+test-*.html
+test-*.ps1

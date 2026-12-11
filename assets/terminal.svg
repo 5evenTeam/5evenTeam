@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 640" width="1180" height="640" role="img" aria-labelledby="title desc" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',monospace">
+  <title id="title">5evenTeam terminal profile</title>
+  <desc id="desc">An animated terminal window showing a neofetch-style profile for Parko, GitHub handle 5evenTeam.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#010409"/>
+    </linearGradient>
+
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39d353"/>
+      <stop offset="0.55" stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#79c0ff"/>
+    </linearGradient>
+
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3fb950" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="ambient" cx="0.12" cy="0.02" r="0.85">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0.13"/>
+      <stop offset="0.45" stop-color="#3fb950" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.72">
+      <stop offset="0.62" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.38"/>
+    </radialGradient>
+
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+
+    <filter id="artGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="winShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <clipPath id="win">
+      <rect x="10" y="10" width="1160" height="620" rx="16"/>
+    </clipPath>
+
+    <clipPath id="body">
+      <rect x="10" y="54" width="1160" height="576"/>
+    </clipPath>
+
+    <clipPath id="promptClip">
+      <rect x="30" y="76" width="0" height="26">
+        <animate attributeName="width" from="0" to="360" begin="0.35s" dur="0.65s" fill="freeze" calcMode="spline" keySplines="0.3 0.6 0.4 1"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g opacity="0" filter="url(#winShadow)">
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur="0.55s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+
+    <g clip-path="url(#win)">
+      <rect x="10" y="10" width="1160" height="620" fill="url(#bg)"/>
+      <rect x="10" y="54" width="1160" height="576" fill="#010409"/>
+      <rect x="10" y="54" width="1160" height="576" fill="url(#grid)" opacity="0.45"/>
+      <rect x="10" y="54" width="1160" height="576" fill="url(#ambient)"/>
+
+      <!-- window chrome -->
+      <path d="M26 10H1154A16 16 0 0 1 1170 26V54H10V26A16 16 0 0 1 26 10Z" fill="#161b22"/>
+      <line x1="10" y1="54" x2="1170" y2="54" stroke="#30363d"/>
+      <circle cx="34" cy="32" r="6" fill="#ff5f56"/>
+      <circle cx="54" cy="32" r="6" fill="#ffbd2e"/>
+      <circle cx="74" cy="32" r="6" fill="#27c93f"/>
+      <text x="590" y="37" text-anchor="middle" font-size="13" fill="#8b949e">5evenTeam@github — ~/profile — zsh</text>
+      <text x="1146" y="37" text-anchor="end" font-size="12" fill="#484f58">tmux</text>
+
+      <!-- prompt -->
+      <g clip-path="url(#promptClip)">
+        <text x="36" y="96" font-size="15">
+          <tspan fill="#3fb950" font-weight="700">5evenTeam</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#79c0ff">github</tspan><tspan fill="#8b949e"> ~ </tspan><tspan fill="#ff7b72">%</tspan><tspan fill="#e6edf3"> neofetch </tspan><tspan fill="#3fb950"><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.1s" repeatCount="indefinite"/>█</tspan>
+        </text>
+      </g>
+
+      <!-- identity panel -->
+      <rect x="48" y="136" width="420" height="344" rx="10" fill="#0d1117" fill-opacity="0.55" stroke="#21262d"/>
+      <path d="M48 162V146A10 10 0 0 1 58 136H82M434 136H458A10 10 0 0 1 468 146V162M468 454V470A10 10 0 0 1 458 480H434M82 480H58A10 10 0 0 1 48 470V454" fill="none" stroke="#3fb950" stroke-width="2" opacity="0.7"/>
+
+      <g opacity="0" filter="url(#artGlow)">
+        <animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.45s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;2 0;-2 0;0 0;0 0" keyTimes="0;0.82;0.84;0.86;0.88;1" dur="9s" repeatCount="indefinite"/>
+        <text x="80" y="216" font-size="30" font-weight="700" fill="url(#art)" xml:space="preserve">
+          <tspan x="80" dy="0">███████╗  ███████╗</tspan>
+          <tspan x="80" dy="40">██╔════╝  ██╔════╝</tspan>
+          <tspan x="80" dy="40">███████╗  █████╗</tspan>
+          <tspan x="80" dy="40">╚════██║  ██╔══╝</tspan>
+          <tspan x="80" dy="40">███████║  ███████╗</tspan>
+          <tspan x="80" dy="40">╚══════╝  ╚══════╝</tspan>
+        </text>
+      </g>
+
+      <text x="258" y="456" text-anchor="middle" font-size="14" fill="#8b949e">[ <tspan fill="#e6edf3">parko</tspan><tspan fill="#3fb950">@5evenTeam</tspan> ]</text>
+
+      <!-- glitch bars -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;0.8;0;0.5;0;0" keyTimes="0;0.72;0.74;0.76;0.78;0.8;1" dur="9s" repeatCount="indefinite"/>
+        <rect x="76" y="252" width="330" height="3" fill="#79c0ff"/>
+        <rect x="90" y="334" width="280" height="2" fill="#ff7b72"/>
+      </g>
+
+      <!-- neofetch details -->
+      <text x="520" y="174" font-size="20" font-weight="700" fill="#e6edf3">parko<tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">5evenTeam</tspan></text>
+      <text x="520" y="196" font-size="13" fill="#8b949e">systems · networking · desktop</text>
+      <line x1="520" y1="212" x2="1128" y2="212" stroke="#30363d"/>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.00s" dur="0.28s" fill="freeze"/>
+        <text x="520" y="250" font-size="14" fill="#3fb950">OS</text>
+        <text x="664" y="250" font-size="15" fill="#c9d1d9">Windows 11 · Linux</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.08s" dur="0.28s" fill="freeze"/>
+        <text x="520" y="288" font-size="14" fill="#3fb950">SHELL</text>
+        <text x="664" y="288" font-size="15" fill="#c9d1d9">PowerShell · bash</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.16s" dur="0.28s" fill="freeze"/>
+        <text x="520" y="326" font-size="14" fill="#3fb950">LANGS</text>
+        <text x="664" y="326" font-size="15" fill="#c9d1d9"><tspan fill="#f0883e">C++</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#79c0ff">Go</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#ffd33d">Python</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#79c0ff">JS/TS</tspan></text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.24s" dur="0.28s" fill="freeze"/>
+        <text x="520" y="364" font-size="14" fill="#3fb950">FOCUS</text>
+        <text x="664" y="364" font-size="15" fill="#c9d1d9">systems · networking · desktop</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.32s" dur="0.28s" fill="freeze"/>
+        <text x="520" y="402" font-size="14" fill="#3fb950">REPOS</text>
+        <text x="664" y="402" font-size="15" fill="#c9d1d9">6 public</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.40s" dur="0.28s" fill="freeze"/>
+        <text x="520" y="440" font-size="14" fill="#3fb950">WEB</text>
+        <text x="664" y="440" font-size="15" fill="#79c0ff">github.com/5evenTeam</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.48s" dur="0.28s" fill="freeze"/>
+        <text x="520" y="478" font-size="14" fill="#3fb950">STATUS</text>
+        <text x="664" y="478" font-size="15" fill="#c9d1d9"><tspan fill="#3fb950">●</tspan> building <tspan fill="#8b949e">·</tspan> shipping</text>
+      </g>
+
+      <!-- palette -->
+      <g transform="translate(520,492)" opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.56s" dur="0.3s" fill="freeze"/>
+        <rect x="0" y="0" width="20" height="20" rx="4" fill="#ff7b72"/>
+        <rect x="26" y="0" width="20" height="20" rx="4" fill="#3fb950"/>
+        <rect x="52" y="0" width="20" height="20" rx="4" fill="#d29922"/>
+        <rect x="78" y="0" width="20" height="20" rx="4" fill="#79c0ff"/>
+        <rect x="104" y="0" width="20" height="20" rx="4" fill="#bc8cff"/>
+        <rect x="130" y="0" width="20" height="20" rx="4" fill="#39d353"/>
+        <rect x="156" y="0" width="20" height="20" rx="4" fill="#f0883e"/>
+        <rect x="182" y="0" width="20" height="20" rx="4" fill="#c9d1d9"/>
+        <text x="222" y="15" font-size="11" fill="#8b949e">tty1 · 256-color</text>
+      </g>
+
+      <line x1="36" y1="530" x2="1144" y2="530" stroke="#21262d" stroke-dasharray="4 8"/>
+
+      <!-- sign-off -->
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.65s" dur="0.35s" fill="freeze"/>
+        <text x="36" y="560" font-size="15"><tspan fill="#3fb950" font-weight="700">5evenTeam</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#79c0ff">github</tspan><tspan fill="#8b949e"> ~ </tspan><tspan fill="#ff7b72">%</tspan><tspan fill="#e6edf3"> ./greet --now</tspan></text>
+        <text x="36" y="592" font-size="15" fill="#8b949e">&gt; <tspan fill="#3fb950">build fast.</tspan> <tspan fill="#79c0ff">break nothing.</tspan> <tspan fill="#d29922">log everything.</tspan> <tspan fill="#3fb950"><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1.1s" repeatCount="indefinite"/>█</tspan></text>
+      </g>
+
+      <!-- CRT effects -->
+      <rect x="10" y="54" width="1160" height="120" fill="url(#scan)" opacity="0.8" clip-path="url(#body)">
+        <animateTransform attributeName="transform" type="translate" from="0 -140" to="0 560" dur="8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="10" y="54" width="1160" height="576" fill="url(#vignette)" clip-path="url(#body)"/>
+
+      <!-- status line -->
+      <rect x="10" y="604" width="1160" height="26" fill="#161b22"/>
+      <line x1="10" y1="604" x2="1170" y2="604" stroke="#30363d"/>
+      <text x="24" y="622" font-size="12" fill="#8b949e">
+        <tspan fill="#3fb950" font-weight="700"> NORMAL </tspan><tspan fill="#30363d">│</tspan> ~/profile <tspan fill="#30363d">│</tspan> git:(main) <tspan fill="#3fb950">✓</tspan> <tspan fill="#30363d">│</tspan> UTF-8 <tspan fill="#30363d">│</tspan> LF
+      </text>
+      <text x="1146" y="622" text-anchor="end" font-size="12" fill="#8b949e">6 public repos</text>
+    </g>
+
+    <rect x="10" y="10" width="1160" height="620" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  </g>
+</svg>
