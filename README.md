@@ -98,9 +98,9 @@ I build software that feels native: desktop shells around live web runtimes, net
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/5evenTeam/5evenTeam/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/5evenTeam/5evenTeam/output/github-contribution-grid-snake.svg"/>
-    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/5evenTeam/5evenTeam/output/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/5evenTeam/5evenTeam/refs/heads/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/5evenTeam/5evenTeam/refs/heads/output/github-contribution-grid-snake.svg"/>
+    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/5evenTeam/5evenTeam/refs/heads/output/github-contribution-grid-snake.svg"/>
   </picture>
 </div>
 

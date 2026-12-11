@@ -211,7 +211,12 @@ def graphql(query: str, variables: dict) -> dict:
 
 def collect() -> dict:
     user = graphql(QUERY, {"login": LOGIN})["user"]
-    repos = [repo for repo in user["repositories"]["nodes"] if not repo["isFork"]]
+    # Keep the profile repo out of its own counters and language breakdown.
+    repos = [
+        repo
+        for repo in user["repositories"]["nodes"]
+        if not repo["isFork"] and repo["name"].lower() != LOGIN.lower()
+    ]
 
     languages: dict[str, dict] = {}
     total_bytes = 0
