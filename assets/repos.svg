@@ -42,7 +42,7 @@
     <text x="36" y="158" font-size="15" font-weight="700" fill="#e6edf3">Tiktok-Lyte</text>
     <circle cx="320" cy="154" r="4" fill="#f1e05a"/>
     <text x="334" y="158" font-size="12.5" fill="#c9d1d9">JavaScript</text>
-    <text x="480" y="158" text-anchor="end" font-size="13" fill="#d29922">★ 6</text>
+    <text x="480" y="158" text-anchor="end" font-size="13" fill="#d29922">★ 11</text>
     <text x="560" y="158" font-size="12.5" fill="#8b949e">Native Windows, macOS and Linux desktop port of TikTok: live web runtime,…</text>
     <line x1="36" y1="179" x2="1144" y2="179" stroke="#21262d" opacity="0.65"/>
     <text x="24" y="202" font-size="13" fill="#3fb950">›</text>
@@ -81,7 +81,7 @@
     <text x="560" y="378" font-size="12.5" fill="#8b949e">—</text>
 
     <line x1="28" y1="416" x2="1152" y2="416" stroke="#21262d" stroke-dasharray="3 6"/>
-    <text x="28" y="437" font-size="10" fill="#484f58">8 public repos · 13 stars</text>
+    <text x="28" y="437" font-size="10" fill="#484f58">8 public repos · 18 stars</text>
     <text x="1152" y="437" text-anchor="end" font-size="10" fill="#484f58">github.com/5evenTeam</text>
   </g>
 
