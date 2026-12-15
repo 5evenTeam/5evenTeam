@@ -34,14 +34,14 @@
 
 ```console
 5evenTeam@github:~$ whoami
-parko
+Nave
 ```
 
 I build software that feels native: desktop shells around live web runtimes, network utilities with real terminal UIs, and small engines in C++, Go, and Python. If it opens fast, ships clean, and has a useful `--help`, I am interested.
 
 ```console
 5evenTeam@github:~$ cat ~/.plan
-[>] shipping tiktok-desktop + Youtube-Lyte
+[>] shipping Tiktok-Lyte + Youtube-Lyte
 [>] sharpening NetBreak + MapIp
 [>] keeping the terminal green
 ```
